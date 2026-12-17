@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "aliya": {
+      "url": "https://manage.aliyapromotions.com/mcp"
+    },
+    "aliya-develop": {
+      "url": "https://manage.aliyapromotions.com/mcp/develop"
+    }
+  }
+}
