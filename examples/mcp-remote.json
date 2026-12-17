@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aliya": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://manage.aliyapromotions.com/mcp"]
+    },
+    "aliya-develop": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://manage.aliyapromotions.com/mcp/develop"]
+    }
+  }
+}
