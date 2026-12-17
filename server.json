@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aliyapromotions/promotions",
+  "title": "Aliya Promotions & Loyalty",
+  "description": "Let AI agents create, validate and analyze promotion campaigns, coupon codes and loyalty rules.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.aliyapromotions.com/features/ai-agents/",
+  "repository": {
+    "url": "https://github.com/aliyapromotions/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.aliyapromotions.com/brand/aliya-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://manage.aliyapromotions.com/mcp"
+    }
+  ]
+}
